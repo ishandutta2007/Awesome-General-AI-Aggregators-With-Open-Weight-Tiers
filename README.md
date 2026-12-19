@@ -86,6 +86,7 @@ The following table lists the top open-source AI aggregators, multi-provider gat
 | **[Helicone](https://github.com/Helicone/helicone)** | [![Stars](https://img.shields.io/github/stars/Helicone/helicone?style=social&color=white)](https://github.com/Helicone/helicone/stargazers) | Apache-2.0 | Open-source LLM observability, cost tracking, caching, and multi-provider proxy gateway for production applications. |
 | **[RouteLLM](https://github.com/lm-sys/RouteLLM)** | [![Stars](https://img.shields.io/github/stars/lm-sys/RouteLLM?style=social&color=white)](https://github.com/lm-sys/RouteLLM/stargazers) | Apache-2.0 | Model router from LMSYS that dynamically routes prompts to cheap/open models or frontier LLMs based on query complexity. |
 | **[BionicGPT](https://github.com/bionic-gpt/bionic-gpt)** | [![Stars](https://img.shields.io/github/stars/bionic-gpt/bionic-gpt?style=social&color=white)](https://github.com/bionic-gpt/bionic-gpt/stargazers) | Apache-2.0 | Enterprise on-premise generative AI portal enabling multi-model privacy routing behind corporate VPC firewalls. |
+| **[ai-panel](https://github.com/ai-dashboad/ai-panel)** | [![Stars](https://img.shields.io/github/stars/ai-dashboad/ai-panel?style=social&color=white)](https://github.com/ai-dashboad/ai-panel/stargazers) | MIT | Self-hosted AI API gateway and token relay written in Go and React that aggregates multiple upstream model providers behind one OpenAI- and Anthropic-compatible endpoint, with key pools, automatic failover, prepaid customer balances and usage billing. |
 
 ---
 
